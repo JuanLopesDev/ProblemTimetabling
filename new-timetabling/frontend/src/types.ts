@@ -1,0 +1,11 @@
+export type Id = string
+export type Course = { id: Id; name: string; code: string }
+export type Professor = { id: Id; name: string; email: string; registration: string }
+export type Subject = { id: Id; name: string; code: string; workloadHours: number; courseId: Id }
+export type TimeSlot = { id: Id; weekday: number; startTime: string; endTime: string }
+export type ClassGroup = { id: Id; name: string; semester: number; subjectId: Id; professorId: Id }
+export type ScheduleEntry = { id: Id; classGroupId: Id; timeSlotId: Id }
+export type Dashboard = { courses: number; professors: number; subjects: number; scheduleEntries: number }
+export type User = { id: Id; name: string; email: string; role: string }
+export type LoginResult = { accessToken: string; expiresAt: string; user: User }
+export type Resource = 'courses' | 'professors' | 'subjects' | 'time-slots' | 'class-groups' | 'schedule-entries'

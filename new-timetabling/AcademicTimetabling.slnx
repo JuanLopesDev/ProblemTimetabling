@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/backend/">
+    <Project Path="backend/AcademicTimetabling.Api/AcademicTimetabling.Api.csproj" />
+    <Project Path="backend/AcademicTimetabling.Application/AcademicTimetabling.Application.csproj" />
+    <Project Path="backend/AcademicTimetabling.Domain/AcademicTimetabling.Domain.csproj" />
+    <Project Path="backend/AcademicTimetabling.Infrastructure/AcademicTimetabling.Infrastructure.csproj" />
+  </Folder>
+</Solution>

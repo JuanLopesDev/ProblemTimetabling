@@ -1,0 +1,32 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.AspNetCore.Authentication.JwtBearer" Version="10.0.10" />
+    <PackageReference Include="Microsoft.EntityFrameworkCore.Design" Version="10.0.10">
+      <PrivateAssets>all</PrivateAssets>
+      <IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
+    </PackageReference>
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="../AcademicTimetabling.Domain/AcademicTimetabling.Domain.csproj" />
+    <ProjectReference Include="../AcademicTimetabling.Application/AcademicTimetabling.Application.csproj" />
+    <ProjectReference Include="../AcademicTimetabling.Infrastructure/AcademicTimetabling.Infrastructure.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Compile Remove="Application/Contracts.cs" />
+    <Compile Remove="Application/Options.cs" />
+    <Compile Remove="Application/Abstractions.cs" />
+    <Compile Remove="Application/Services.cs" />
+    <Compile Remove="Domain/Entities.cs" />
+    <Compile Remove="Infrastructure/TimetablingDbContext.cs" />
+  </ItemGroup>
+
+</Project>
