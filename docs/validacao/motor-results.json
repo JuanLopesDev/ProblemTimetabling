@@ -1,0 +1,115 @@
+[
+  {
+    "cenario": "exemplo",
+    "semente": 42,
+    "aulas": 3,
+    "metricas": {
+      "conflitos_professor": 0,
+      "conflitos_turma": 0,
+      "fora_disponibilidade": 0,
+      "janelas_professor": 0,
+      "janelas_turma": 0,
+      "custo_total": 0.0
+    },
+    "valida": true,
+    "segundos": 0.0024,
+    "custo_inicial_ag": 0.0,
+    "custo_final_ag": 0.0,
+    "custo_final_sa": 0.0,
+    "grade": [
+      {
+        "alocacao_id": "A2",
+        "professor_id": "P2",
+        "disciplina_id": "D2",
+        "turma_id": "T1",
+        "slot": {
+          "id": "S1",
+          "dia": "segunda",
+          "turno": "manha",
+          "inicio_minutos": 480,
+          "duracao_minutos": 50
+        }
+      },
+      {
+        "alocacao_id": "A1",
+        "professor_id": "P1",
+        "disciplina_id": "D1",
+        "turma_id": "T1",
+        "slot": {
+          "id": "S2",
+          "dia": "segunda",
+          "turno": "manha",
+          "inicio_minutos": 530,
+          "duracao_minutos": 50
+        }
+      },
+      {
+        "alocacao_id": "A1",
+        "professor_id": "P1",
+        "disciplina_id": "D1",
+        "turma_id": "T1",
+        "slot": {
+          "id": "S3",
+          "dia": "segunda",
+          "turno": "manha",
+          "inicio_minutos": 580,
+          "duracao_minutos": 50
+        }
+      }
+    ]
+  },
+  {
+    "cenario": "referencia-42",
+    "semente": 42,
+    "aulas": 252,
+    "metricas": {
+      "conflitos_professor": 0,
+      "conflitos_turma": 0,
+      "fora_disponibilidade": 0,
+      "janelas_professor": 22,
+      "janelas_turma": 4,
+      "custo_total": 260.0
+    },
+    "valida": true,
+    "segundos": 7.4186,
+    "custo_inicial_ag": 90500.0,
+    "custo_final_ag": 20490.0,
+    "custo_final_sa": 260.0
+  },
+  {
+    "cenario": "referencia-123",
+    "semente": 123,
+    "aulas": 252,
+    "metricas": {
+      "conflitos_professor": 0,
+      "conflitos_turma": 0,
+      "fora_disponibilidade": 0,
+      "janelas_professor": 24,
+      "janelas_turma": 5,
+      "custo_total": 290.0
+    },
+    "valida": true,
+    "segundos": 6.8621,
+    "custo_inicial_ag": 50510.0,
+    "custo_final_ag": 440.0,
+    "custo_final_sa": 290.0
+  },
+  {
+    "cenario": "referencia-2026",
+    "semente": 2026,
+    "aulas": 252,
+    "metricas": {
+      "conflitos_professor": 0,
+      "conflitos_turma": 0,
+      "fora_disponibilidade": 0,
+      "janelas_professor": 25,
+      "janelas_turma": 2,
+      "custo_total": 270.0
+    },
+    "valida": true,
+    "segundos": 6.0816,
+    "custo_inicial_ag": 40590.0,
+    "custo_final_ag": 450.0,
+    "custo_final_sa": 270.0
+  }
+]

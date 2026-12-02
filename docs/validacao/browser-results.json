@@ -1,0 +1,13 @@
+{
+  "results": [
+    "Primeiro administrador criado pela interface",
+    "Cadastro e edição de professores e coordenadores",
+    "Cursos, turmas, disciplinas, slots e exclusão persistidos",
+    "Disponibilidade de segunda e sábado persiste após recarregar",
+    "Geração real: 2 aulas, zero conflitos; CSV baixado e conteúdo validado",
+    "Layout 1440px/390px; menu móvel e grade rolável sem transbordamento da página",
+    "Professor consulta a própria grade e não recebe ações de coordenação",
+    "Nenhuma exceção JavaScript no navegador"
+  ],
+  "errors": []
+}
